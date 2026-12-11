@@ -15,7 +15,7 @@
 #
 #  Optional settings (put before the command, e.g. BRANCH=website-rebrand bash deploy.sh):
 #    BRANCH        git branch to deploy                  (default: master)
-#    APP_NAME      PM2 process name                      (default: printempire)
+#    APP_NAME      PM2 process name                      (default: theprintempire, the live app's name)
 #    RESTART_MODE  auto | pm2 | passenger | none         (default: auto)
 #    HEALTH_URL    URL to check after deploy             (default: http://127.0.0.1:<PORT>/)
 #    APP_DIR       project folder                        (default: the folder this script is in)
@@ -23,7 +23,7 @@
 set -Eeuo pipefail
 
 BRANCH="${BRANCH:-master}"
-APP_NAME="${APP_NAME:-printempire}"
+APP_NAME="${APP_NAME:-theprintempire}"
 RESTART_MODE="${RESTART_MODE:-auto}"
 FORCE=0
 
